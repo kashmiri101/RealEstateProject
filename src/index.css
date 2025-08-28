@@ -1,0 +1,440 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* section 1  */
+/* hero section start  */
+.hero {
+  background: radial-gradient(circle at 10% 20%, #b9e4c9 0%, #337c80 40%, #2a6b6e 100%);
+  min-height: 60vh;
+  /* Make hero section full screen height */
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hero h3 {
+  text-align: left;
+  margin: 0;
+  padding-left: 2rem;
+  padding-bottom: 2rem;
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.hero img {
+  position: relative;
+  bottom: 0;
+  left: 10px;
+  max-height: 100%;
+  height: auto;
+  object-fit: contain;
+
+  border-radius: 50%;
+  padding: 20px;
+
+  /* Only soft glow around the image – no side coverage */
+  background:
+    radial-gradient(circle at center, rgba(159, 168, 163, 0.3) 20%, transparent 70%),
+    radial-gradient(circle at center, rgba(185, 228, 201, 0.15) 20%, transparent 70%);
+}
+
+.bottom-navbar {
+  position: relative;
+  z-index: 100;
+  overflow: visible !important; /* Ensure dropdown can overflow navbar */
+}
+
+.navbar .dropdown-menu {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0;
+  z-index: 9999 !important;
+}
+
+/* broker review page  */
+.form .form-label {
+  font-weight: 600;
+}
+
+.form .form-control {
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.form .btn-outline-secondary {
+  padding: 6px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+
+.form .form-label {
+  font-weight: 600;
+}
+
+.form .form-control {
+  border-radius: 4px;
+}
+
+/* About us page  */
+@media (max-width: 991.98px) { /* medium devices and below */
+  .about-us .position-relative > div {
+    top: 10px !important;
+    right: 10px !important;
+    border-radius: 15px !important;
+  }
+
+  .about-us .btn {
+    width: 100%;
+  }
+
+  .about-us p.text-muted {
+    font-size: 0.9rem;
+  }
+
+  .about-us h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 575.98px) { /* small devices */
+  .about-us h2 {
+    font-size: 1.5rem !important;
+  }
+
+  .about-us .position-relative > div {
+    top: 5px !important;
+    right: 5px !important;
+  }
+
+  .about-us .btn {
+    padding: 10px 0 !important;
+  }
+}
+@media (max-width: 991.98px) { /* Medium devices and below */
+  .categories .position-relative > div {
+    top: 10px !important;
+    left: 10px !important;
+    border-radius: 15px !important;
+  }
+
+  .categories h2 {
+    font-size: 1.8rem;
+  }
+
+  .categories .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 575.98px) { /* Small devices */
+  .categories .position-relative > div {
+    top: 5px !important;
+    left: 5px !important;
+  }
+
+  .categories h2 {
+    font-size: 1.5rem !important;
+  }
+
+  .categories p.text-muted {
+    font-size: 0.9rem;
+  }
+}
+
+/* CompareBrokers page  */
+/* section 1 */
+.compare-section {
+  background: linear-gradient(to bottom, #d9f3f5, #ffffff);
+}
+
+.broker-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.broker-card:hover {
+  transform: translateY(-5px);
+}
+
+.broker-logo {
+  width: 60px;
+  margin: 10px auto;
+}
+
+.broker-name {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.compare-table th,
+.compare-table td {
+  vertical-align: middle;
+  text-align: center;
+}
+@media (max-width: 991.98px) {
+  /* Remove extra margin on h5 inside cards */
+  .card-body h5 {
+    margin-right: 0 !important;
+    font-size: 1.1rem;
+  }
+
+  /* Make images more fluid and smaller on medium devices */
+  .card-head img {
+    width: 70% !important;
+    max-width: 100%;
+  }
+
+  /* Buttons full width on smaller devices */
+  .card .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  /* Further reduce font sizes */
+  .card-body h5 {
+    font-size: 1rem !important;
+  }
+
+  /* Stack image and text vertically */
+  .card .d-flex {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  /* Make images smaller */
+  .card-head img {
+    width: 50% !important;
+  }
+
+  /* Adjust card padding on small devices */
+  .card {
+    padding: 1rem !important;
+  }
+
+  /* Reduce spacing in the card content */
+  .ms-3 {
+    margin-left: 0 !important;
+  }
+}
+
+ /* App. jsx page  */
+/* Custom styled nav button (matches your original design perfectly) */
+.custom-nav-btn {
+  width: 40px;
+  height: 40px;
+  background-color: #2F7478; /* or #007bff for Bootstrap primary */
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.custom-nav-btn:hover {
+  background-color: #2F7478;
+}
+
+.custom-nav-btn svg {
+  font-size: 16px;
+}
+.swiper-button-next.custom-nav-btn {
+  width: 40px;
+  height: 40px;
+  background-color: #2F7478;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  transform: translateY(-50%);
+  z-index: 10;
+  color: white;
+  cursor: pointer;
+}
+
+/* Medium screens */
+@media (max-width: 768px) {
+  .swiper-button-next.custom-nav-btn {
+    width: 32px;
+    height: 32px;
+    right: 15px;
+  }
+}
+
+/* Small screens */
+@media (max-width: 576px) {
+  .swiper-button-next.custom-nav-btn {
+    width: 28px;
+    height: 28px;
+    right: 10px;
+  }
+}
+
+/* slider 2   */
+/* titanium section  */
+.titanium {
+  position: relative;
+  overflow: hidden;
+}
+
+.titanium .section-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: black;
+}
+
+.titanium .section-subtitle {
+  color: black;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.titanium .card-box {
+ 
+  border-radius: 10px;
+  border: 2px solid black;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  min-height: 300px;
+  transition: 0.3s ease;
+}
+
+.titanium .card-box:hover {
+  transform: translateY(-5px);
+  border-color: black;
+}
+
+.titanium .icon-box {
+  background-color: #ccc;
+  color: #333;
+  font-weight: bold;
+  height: 80px;
+  width: 80px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.titanium .company-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.titanium .company-desc {
+  font-size: 0.875rem;
+  color: black;
+}
+
+.titanium .nav-btn {
+  color: white;
+  background-color: black;
+  width: 40px;
+  height: 40px;
+  font-size: 1.9rem;
+  border-radius: 50%;
+  position: absolute;
+  top: 45%;
+  z-index: 10;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.titanium .swiper-button-prev {
+  left: -5px;
+}
+
+.titanium .swiper-button-next {
+  right: -5px;
+}
+/* Default nav button styling */
+.nav-btn {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  cursor: pointer;
+}
+
+/* Positioning for nav buttons */
+.swiper-button-prev.nav-btn {
+  left: 10px;
+}
+
+.swiper-button-next.nav-btn {
+  right: 10px;
+}
+
+/* RESPONSIVE Swiper breakpoints */
+.titanium-swiper .swiper-wrapper {
+  display: flex;
+}
+
+/* Responsive adjustments using Swiper breakpoints */
+@media (max-width: 991.98px) {
+  .titanium-swiper .swiper-slide {
+    flex: 0 0 50%; /* 2 slides per view */
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .titanium-swiper .swiper-slide {
+    flex: 0 0 100%; /* 1 slide per view */
+    max-width: 100%;
+  }
+
+  .nav-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+  }
+
+  .swiper-button-prev.nav-btn {
+    left: 5px;
+  }
+
+  .swiper-button-next.nav-btn {
+    right: 5px;
+  }
+}
+
+
+
+
+
+

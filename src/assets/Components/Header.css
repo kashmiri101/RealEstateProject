@@ -1,0 +1,24 @@
+.top-navbar {
+  background-color: #3b7f84; /* top navbar color */
+  color: white;
+}
+
+.bottom-navbar {
+  background-color: #C2EDCE; /* bottom navbar color */
+}
+
+.top-navbar .nav-link,
+.bottom-navbar .nav-link {
+  color: white !important;
+  margin-right: 15px;
+  font-weight: 400;
+}
+
+.bottom-navbar .nav-link {
+  color: black !important;
+}
+
+.signup-text {
+  color: white;
+  cursor: pointer;
+}
